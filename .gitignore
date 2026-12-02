@@ -1,0 +1,34 @@
+# Secrets
+.env*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated data and reports (large, reproducible)
+artifacts/data/
+artifacts/reports/
+artifacts/models/*/catboost_comparison.joblib
+
+# Leftover JS template from AI Studio
+node_modules/
+build/
+dist/
+coverage/
+catboost_info/

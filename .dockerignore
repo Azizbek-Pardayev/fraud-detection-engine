@@ -1,0 +1,15 @@
+.venv
+__pycache__
+*.pyc
+.git
+.env
+artifacts
+node_modules
+src
+public
+tests
+index.html
+package.json
+bun.lock
+vite.config.ts
+tsconfig.json
